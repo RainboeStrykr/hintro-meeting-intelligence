@@ -4,8 +4,8 @@ Mark completed items with [x].
 
 ## Core Requirements
 
-- [ ] Public GitHub repository submitted
-- [ ] Application deployed and accessible publicly
+- [x] Public GitHub repository submitted
+- [x] Application deployed and accessible publicly
 - [x] README contains setup and run instructions
 - [x] Authentication implemented
 - [x] Database models designed and documented
@@ -25,9 +25,9 @@ Mark completed items with [x].
 
 ## Submission Deliverables
 
-- [ ] Public GitHub Repository
-- [ ] Live Deployment URL
-- [ ] Swagger/OpenAPI URL (public)
+- [x] Public GitHub Repository
+- [x] Live Deployment URL
+- [x] Swagger/OpenAPI URL (public)
 - [x] README.md (setup, env vars, local execution, API examples)
 - [x] README.md deployment instructions
 - [x] DECISIONS.md
